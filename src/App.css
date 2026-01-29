@@ -1,0 +1,132 @@
+
+
+.amazon-navbar {
+  background-color: #131921;
+  height: 7%;
+}
+
+.amazon-logo {
+  height: 100%;
+}
+.fi-fr{
+  font-size: 20px;
+}
+.amazon-logo-img {
+  height: 55px;        /* نفس Amazon تقريبًا */
+  width: auto;
+  object-fit: contain;
+  margin-top: 15px;
+}
+/* SEARCH */
+.amazon-search {
+  flex: 1;
+  max-width: 700px;
+  margin-left: 42px;
+}
+
+.amazon-search input {
+  border-radius: 4px 0 0 4px;
+  border: none;
+  
+  height: 62px
+}
+
+.amazon-search button {
+  border-radius: 0 4px 4px 0;
+  background-color: #febd69;
+  border: none;
+}
+
+.amazon-search button:hover {
+  background-color: #f3a847;
+}
+
+/* LINKS RIGHT */
+.amazon-link {
+  color: white !important;
+  font-size: 12px;
+  line-height: 1.2;
+  margin-left: 15px;
+}
+
+.amazon-link strong {
+  font-size: 14px;
+}
+
+/* CART */
+.amazon-cart {
+  font-size: 16px;
+  font-weight: bold;
+}
+.amazon-carousel {
+  position: relative;
+}
+
+.carousel-img-wrapper {
+  width: 100%;
+  height: 420px;
+  overflow: hidden;
+}
+
+.carousel-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center; /* ← هذا هو السحر */
+  display: block;
+}
+
+.amazon-carousel::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 120px;
+  background: linear-gradient(to bottom, rgba(255,255,255,0), #fff);
+  z-index: 2;
+}
+
+.home-sections {
+  background-color: #e3e6e6;
+  padding: 20px;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: -150px; /* ← تطلع فوق شوية كيما Amazon */
+}
+
+.home-card {
+  background: white;
+  padding: 15px;
+  border-radius: 4px;
+}
+
+.home-card h4 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.home-card img {
+  width: 100%;
+  height: 144px;
+  object-fit: cover;
+}
+
+.home-card p {
+  margin-top: 10px;
+  color: #007185;
+  font-size: 14px;
+  cursor: pointer;
+}
+.produits{
+  display: grid;
+  flex-wrap: wrap;
+  gap: 5px;
+  position: relative;
+  grid-template-columns: repeat(2, 2fr);
+
+}
